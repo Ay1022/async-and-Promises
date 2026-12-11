@@ -14,3 +14,16 @@
 // Done
 
 // your code
+console.log("Step 1")
+setTimeout(()=>{
+    console.log("Step 2");
+    setTimeout(()=>{console.log("Step 3");
+            setTimeout(()=>{
+                console.log("Done")
+
+            })
+                
+        })
+    })
+
+setInterval(()=>{console.log("Every second")},1000)

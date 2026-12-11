@@ -25,6 +25,10 @@ function login(password) {
   });
 }
 
-const password = "wrong";
+const password = "secret";
 
 // your code
+login(password)
+  .then((message) => console.log(message))
+  .catch((error) => console.log("Error: " + error.message))
+  .finally(() => console.log("Request finished"));

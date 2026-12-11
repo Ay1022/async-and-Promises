@@ -10,3 +10,22 @@
 // Error: Not enough money
 
 // your code
+function withdraw(balance, amount) {
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            if (amount <= balance) {
+                resolve("New balance: " + (balance - amount));
+            } else {
+                reject(new Error("Not enough money"));
+            }
+        }, 100);
+    });
+}
+
+withdraw(100, 30)
+    .then((result) => console.log(result))
+    .catch((error) => console.log("Error: " + error.message));
+
+withdraw(100, 150)
+    .then((result) => console.log(result))
+    .catch((error) => console.log("Error: " + error.message));

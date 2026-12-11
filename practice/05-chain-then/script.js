@@ -15,3 +15,6 @@ function getNumber() {
 }
 
 // your code
+getNumber().then((n)=>  n * 2)
+          .then((n)=>  n + 1)
+          .then((n)=> console.log("Result: "+ n))

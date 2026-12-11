@@ -16,3 +16,5 @@ function loadProduct() {
 }
 
 // your code
+loadProduct().then((n)=>console.log(`${n.name} costs ${n.price}`))
+console.log("Loading product...")

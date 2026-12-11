@@ -15,3 +15,14 @@ function getPrice() {
 }
 
 // your code
+
+getPrice()
+  .then((price) => {
+    return price * 0.9;
+  })
+  .then((price) => {
+    return price + 15;
+  })
+  .then((total) => {
+    console.log("Total: " + total);
+  });

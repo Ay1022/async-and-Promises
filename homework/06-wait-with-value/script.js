@@ -10,3 +10,12 @@
 // Hello
 
 // your code
+function wait(ms,value){
+    return new Promise((resolve)=>{
+        setTimeout(()=>{
+            resolve(value)
+        },ms)
+    })
+}
+console.log("Waiting...")
+wait(300,"Hello").then((r)=> console.log(r))

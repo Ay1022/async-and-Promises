@@ -11,3 +11,6 @@
 // Order shipped
 
 // your code
+console.log("Order placed")
+setTimeout(()=>console.log("Order shipped"),300)
+console.log("Thank you")
